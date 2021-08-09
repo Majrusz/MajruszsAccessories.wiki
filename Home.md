@@ -4,6 +4,8 @@
 
 Here you can find out how each accessory works.
 
+- [Accessory Progression](https://github.com/Majrusz/MajruszsAccessories/wiki/Accessory-Progression)
+
 ***
 
 ### Accessory list:

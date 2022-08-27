@@ -1,9 +1,13 @@
 # Certificate of Taming
 ## Information
 
-All animals you tame are **15%/20%/25%** stronger.
+Increases tamed animal's health by 20%. _(min. 8%, max. 32%)_
 
-This increases their health, damage and if the animal is a horse, also their jump strength and movement speed.
+Increases tamed wolf's damage by 20%. _(min. 8%, max. 32%)_
+
+Increases tamed horse's movement speed by 20%. _(min. 8%, max. 32%)_
+
+Increases tamed horse's jump height by 20%. _(min. 8%, max. 32%)_
 
 ## Drops from
 
@@ -11,4 +15,4 @@ Has a **1%** chance to drop when taming animals.
 
 ## Villager Trades
 
-Can be sold to a Shepherd for **17** emeralds. _(2nd tier trade)_
+Can be sold to a Shepherd for **7** emeralds. _(5th tier trade)_

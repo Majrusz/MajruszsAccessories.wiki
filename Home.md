@@ -7,12 +7,12 @@ Here you can find detailed description of each accessory.
 ***
 
 ### Accessory list:
-- [Fisherman Emblem](https://github.com/Majrusz/MajruszsAccessories/wiki/Fisherman-Emblem)
-- [Giant Seed](https://github.com/Majrusz/MajruszsAccessories/wiki/Fisherman-Emblem)
+- [Adventurer's Guide](https://github.com/Majrusz/MajruszsAccessories/wiki/Adventurer's-Guide)
+- [Angler's Trophy](https://github.com/Majrusz/MajruszsAccessories/wiki/Angler's-Trophy)
+- [Certificate of Taming](https://github.com/Majrusz/MajruszsAccessories/wiki/Certificate-of-Taming)
 - [Idol of Fertility](https://github.com/Majrusz/MajruszsAccessories/wiki/Idol-of-Fertility)
 - [Lucky Rock](https://github.com/Majrusz/MajruszsAccessories/wiki/Lucky-Rock)
-- [Magma Stone](https://github.com/Majrusz/MajruszsAccessories/wiki/Magma-Stone)
 - [Secret Ingredient](https://github.com/Majrusz/MajruszsAccessories/wiki/Secret-Ingredient)
-- [Certificate of Taming](https://github.com/Majrusz/MajruszsAccessories/wiki/Certificate-of-Taming)
+- [Tamed Potato Beetle](https://github.com/Majrusz/MajruszsAccessories/wiki/Tamed-Potato-Beetle)
 
 ***

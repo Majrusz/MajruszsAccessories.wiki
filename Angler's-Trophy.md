@@ -1,4 +1,4 @@
-# Fisherman Emblem
+# Angler's Trophy
 ## Information
 
 Increases luck by 3 when fishing. _(min. 1, max. 5)_

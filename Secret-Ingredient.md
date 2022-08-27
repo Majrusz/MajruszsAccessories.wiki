@@ -1,15 +1,14 @@
 # Secret Ingredient
 ## Information
 
-Created potions have an extra **10%/15%/20%** of duration and an extra **1/1/2** amplifier level(s).
+Makes created potions **1** level stronger. (min. 1, max. 2)
 
-You need to right-click the brewing stand to make this work.
+Decreases duration of created potions by **50%**. (min. 80%, max. 20%)
 
-## Craftable
+## Drops from
 
-It is craftable with **Blaze Powder**, **Fermented Spider Eye**, **Magma Cream**,
-**Glistering Melon Slice**, **Golden Carrot**, **Rabbit Foot**, **Ghast Tear**, **Sugar**, and **Pufferfish**.
+Has a 1% chance to drop from Witch.
 
 ## Villager Trades
 
-Can be sold to a Cleric for **7** emeralds. _(2nd tier trade)_
+Can be sold to a Cleric for **7** emeralds. _(5th tier trade)_

@@ -7,7 +7,7 @@ Decreases duration of created potions by **50%**. _(min. 80%, max. 20%)_
 
 ## Drops from
 
-Has a 1% chance to drop from Witch.
+Has a **1%** chance to drop from Witch.
 
 ## Villager Trades
 

@@ -1,9 +1,9 @@
 # Secret Ingredient
 ## Information
 
-Makes created potions **1** level stronger. (min. 1, max. 2)
+Makes created potions **1** level stronger. _(min. 1, max. 2)_
 
-Decreases duration of created potions by **50%**. (min. 80%, max. 20%)
+Decreases duration of created potions by **50%**. _(min. 80%, max. 20%)_
 
 ## Drops from
 

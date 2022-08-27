@@ -1,7 +1,7 @@
 # Angler's Trophy
 ## Information
 
-Increases luck by 3 when fishing. _(min. 1, max. 5)_
+Increases luck by **3** when fishing. _(min. 1, max. 5)_
 
 ## Drops from
 

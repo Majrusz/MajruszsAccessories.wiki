@@ -16,5 +16,3 @@ Here you can find detailed description of each accessory.
 - [Lucky Rock](https://github.com/Majrusz/MajruszsAccessories/wiki/Lucky-Rock)
 - [Secret Ingredient](https://github.com/Majrusz/MajruszsAccessories/wiki/Secret-Ingredient)
 - [Tamed Potato Beetle](https://github.com/Majrusz/MajruszsAccessories/wiki/Tamed-Potato-Beetle)
-
-***

@@ -1,7 +1,7 @@
 # Adventurer's Guide
 ## Information
 
-All structure chests contain **1%** more loot for every **50** blocks further from home, up to **120%**. _(min. 0.4% up to 48%, max. 1.6% up to 192%)_ \
+All structure chests contain **1%** _(0.4%~1.6%)_ more loot for every **50** blocks further from home, up to **120%** _(48%~192%)_. \
 Used to craft [Overworld Rune](https://github.com/Majrusz/MajruszsAccessories/wiki/Overworld-Rune).
 
 ## How To Get?

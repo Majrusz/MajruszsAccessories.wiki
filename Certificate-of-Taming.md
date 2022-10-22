@@ -1,10 +1,11 @@
 # Certificate of Taming
 ## Information
 
-Increases tamed animal's health by **20%**. _(min. 8%, max. 32%)_ \
-Increases tamed wolf's damage by **20%**. _(min. 8%, max. 32%)_ \
-Increases tamed horse's movement speed by **20%**. _(min. 8%, max. 32%)_ \
-Increases tamed horse's jump height by **20%**. _(min. 8%, max. 32%)_
+Increases tamed animal's health by **20%** _(8%~32%)_. \
+Increases tamed wolf's damage by **20%** _(8%~32%)_. \
+Increases tamed horse's movement speed by **20%** _(8%~32%)_. \
+Increases tamed horse's jump height by **20%** _(8%~32%)_. \
+Used to craft [Overworld Rune](https://github.com/Majrusz/MajruszsAccessories/wiki/Overworld-Rune).
 
 ## How To Get?
 

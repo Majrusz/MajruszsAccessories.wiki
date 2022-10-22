@@ -3,7 +3,7 @@
 
 Gives a **25%** chance to double the loot when harvesting. _(min. 10%, max. 40%)_
 
-## Drops from
+## How To Get?
 
 Has a **0.2%** chance to drop when harvesting.
 

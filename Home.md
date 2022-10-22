@@ -14,5 +14,7 @@ Here you can find detailed description of each accessory.
 - [Certificate of Taming](https://github.com/Majrusz/MajruszsAccessories/wiki/Certificate-of-Taming)
 - [Idol of Fertility](https://github.com/Majrusz/MajruszsAccessories/wiki/Idol-of-Fertility)
 - [Lucky Rock](https://github.com/Majrusz/MajruszsAccessories/wiki/Lucky-Rock)
+- [Overworld Rune](https://github.com/Majrusz/MajruszsAccessories/wiki/Overworld-Rune)
 - [Secret Ingredient](https://github.com/Majrusz/MajruszsAccessories/wiki/Secret-Ingredient)
 - [Tamed Potato Beetle](https://github.com/Majrusz/MajruszsAccessories/wiki/Tamed-Potato-Beetle)
+- [White Flag](https://github.com/Majrusz/MajruszsAccessories/wiki/White-Flag)

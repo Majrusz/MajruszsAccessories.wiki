@@ -1,7 +1,8 @@
 # Angler's Trophy
 ## Information
 
-Increases luck by **3** when fishing. _(min. 1, max. 5)_
+Increases luck by **3** _(1~5)_ when fishing. \
+Used to craft [Overworld Rune](https://github.com/Majrusz/MajruszsAccessories/wiki/Overworld-Rune).
 
 ## How To Get?
 

@@ -16,7 +16,7 @@ Decreases damage received by **6.25%** _(2.5%~10%)_.
 
 ## How To Get?
 
-Combine this 8 accessories in the crafting table:
+Combine these 8 accessories in a crafting table:
 - [Adventurer's Guide](https://github.com/Majrusz/MajruszsAccessories/wiki/Adventurer's-Guide)
 - [Angler's Trophy](https://github.com/Majrusz/MajruszsAccessories/wiki/Angler's-Trophy)
 - [Certificate of Taming](https://github.com/Majrusz/MajruszsAccessories/wiki/Certificate-of-Taming)

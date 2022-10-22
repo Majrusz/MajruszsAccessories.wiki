@@ -7,7 +7,7 @@ It has different extra loot in **the Overworld**, **the Nether** and **the End**
 
 Has a chance to drop **Enderium Shard** when mining End Stone. _(if Majrusz's Progressive Difficulty is installed)_
 
-## Drops from
+## How To Get?
 
 Has a **0.02%** chance to drop when mining.
 

@@ -1,11 +1,10 @@
 # Lucky Rock
 ## Information
 
-Gives a **3%** chance for extra loot when mining any stone-related block. _(min. 1.2%, max. 4.8%)_
-
-It has different extra loot in **the Overworld**, **the Nether** and **the End**.
-
-Has a chance to drop **Enderium Shard** when mining End Stone. _(if Majrusz's Progressive Difficulty is installed)_
+Gives a **3%** _(1.2%~4.8%)_ chance for extra loot when mining any stone-related block. \
+It has different extra loot in **the Overworld**, **the Nether** and **the End**. \
+Has a chance to drop **Enderium Shard** when mining End Stone. _(if Majrusz's Progressive Difficulty is installed)_ \
+Used to craft [Overworld Rune](https://github.com/Majrusz/MajruszsAccessories/wiki/Overworld-Rune).
 
 ## How To Get?
 

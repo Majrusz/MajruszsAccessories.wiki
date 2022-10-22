@@ -3,7 +3,7 @@
 
 All structure chests contain **1%** more loot for every **50** blocks further from home, up to **120%**. _(min. 0.4% up to 48%, max. 1.6% up to 192%)_
 
-## Drops from
+## How to get?
 
 Has a **2.5%** to spawn in any generated chest.
 

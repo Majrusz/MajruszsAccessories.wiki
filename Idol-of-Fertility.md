@@ -1,7 +1,8 @@
 # Idol of Fertility
 ## Information
 
-Gives a **25%** chance of having twins after breeding. _(min. 10%, max. 40%)_
+Gives a **25%** _(10%~40%)_ chance of having twins after breeding. \
+Used to craft [Overworld Rune](https://github.com/Majrusz/MajruszsAccessories/wiki/Overworld-Rune).
 
 ## How To Get?
 

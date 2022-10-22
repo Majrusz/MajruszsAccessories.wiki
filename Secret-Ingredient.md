@@ -3,7 +3,7 @@
 
 Makes created potions **1** level stronger. _(min. 1, max. 2)_
 
-Decreases duration of created potions by **50%**. _(min. 80%, max. 20%)_
+Decreases duration of created potions by **60%**. _(min. 96%, max. 24%)_
 
 ## Drops from
 

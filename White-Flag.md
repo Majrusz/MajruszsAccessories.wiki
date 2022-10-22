@@ -1,8 +1,9 @@
 # White Flag
 ## Information
 
-Decreases damage received by **20%**. _(min. 8%, max. 32%)_ \
-Decreases damage dealt by **60%**. _(min. 96%, max. 24%)_
+Decreases damage received by **20%** _(8%~32%)_. \
+Decreases damage dealt by **60%** _(96%~24%)_. \
+Used to craft [Overworld Rune](https://github.com/Majrusz/MajruszsAccessories/wiki/Overworld-Rune).
 
 ## How To Get?
 

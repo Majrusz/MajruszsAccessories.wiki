@@ -3,7 +3,7 @@
 
 Gives a **25%** chance of having twins after breeding. _(min. 10%, max. 40%)_
 
-## Drops from
+## How To Get?
 
 Has a **0.5%** chance to drop when breeding.
 

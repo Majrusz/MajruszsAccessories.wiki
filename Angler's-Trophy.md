@@ -3,7 +3,7 @@
 
 Increases luck by **3** when fishing. _(min. 1, max. 5)_
 
-## How to get?
+## How To Get?
 
 Has a **7.5%** chance to drop from **Angler's Treasure Bag**. _(if Majrusz's Progressive Difficulty is installed)_ \
 Has a **0.375%** chance to drop when fishing. _(otherwise)_

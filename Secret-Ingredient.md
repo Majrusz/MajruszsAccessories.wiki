@@ -1,8 +1,9 @@
 # Secret Ingredient
 ## Information
 
-Makes created potions **1** level stronger. _(min. 1, max. 2)_ \
-Decreases duration of created potions by **60%**. _(min. 96%, max. 24%)_
+Makes created potions **1** _(1~2)_ level stronger. \
+Decreases duration of created potions by **60%** _(96%~24%)_. \
+Used to craft [Overworld Rune](https://github.com/Majrusz/MajruszsAccessories/wiki/Overworld-Rune).
 
 ## How To Get?
 
